@@ -1,0 +1,215 @@
+body {
+  background-color: #0f172a;
+  color: #94a3b8;
+  margin: 0;
+  padding: 0;
+}
+
+.app-container {
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+/* Brightening the main title to pop on the dark background */
+.app-title {
+  text-align: center;
+  font-size: 2.2rem;
+  color: #f8fafc;
+  margin-bottom: 8px;
+  font-weight: 700;
+}
+
+/* Control panel for the test buttons */
+.button-container {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  margin: 24px 0;
+}
+
+.btn {
+  padding: 10px 16px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+}
+
+/* Muted soft red button for dark mode */
+.btn-danger {
+  background-color: #311d1d;
+  color: #fca5a5;
+  border: 1px solid #7f1d1d;
+}
+
+.btn-danger:hover {
+  background-color: #7f1d1d;
+  color: white;
+  transform: translateY(-1px);
+}
+
+/* Muted soft teal button for dark mode */
+.btn-success {
+  background-color: #112d2a;
+  color: #99f6e4;
+  border: 1px solid #115e59;
+}
+
+.btn-success:hover {
+  background-color: #115e59;
+  color: white;
+  transform: translateY(-1px);
+}
+
+.btn-secondary {
+  background-color: #334155;
+  color: #f1f5f9;
+}
+
+.btn-secondary:hover {
+  background-color: #475569;
+  color: white;
+  transform: translateY(-1px);
+}
+
+.divider {
+  border: 0;
+  height: 1px;
+  background-color: #1e293b;
+  margin-bottom: 30px;
+}
+
+/* Two-column layout grid */
+.job-list-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+/* --- MUTED DARK JOB CARD STYLES --- */
+.job-card {
+  background: #1e293b;
+  border: 1px solid #334155;
+  border-radius: 16px;
+  padding: 30px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  text-align: center;
+}
+
+/* Lift animation on hover */
+.job-card:hover {
+  transform: translateY(-5px);
+  border-color: #475569;
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.3);
+}
+
+/* Brightening card text elements */
+.job-title {
+  margin: 0 0 8px 0;
+  font-size: 1.4rem;
+  color: #f8fafc;
+  font-weight: 600;
+}
+
+.job-company {
+  margin: 0;
+  font-size: 1.05rem;
+  color: #cbd5e1;
+  font-weight: 500;
+}
+
+/* Dropdown pane for extra details */
+.job-details-pane {
+  margin-top: 20px;
+  padding-top: 16px;
+  border-top: 1px dashed #334155;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  align-items: center;
+}
+
+.detail-item {
+  margin: 0;
+  font-size: 0.95rem;
+  color: #94a3b8;
+}
+
+.detail-item strong {
+  color: #e2e8f0;
+}
+
+.btn-toggle {
+  margin-top: 20px;
+  padding: 10px 20px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  background-color: #334155;
+  color: #f1f5f9;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btn-toggle:hover {
+  background-color: #475569;
+  color: #ffffff;
+}
+
+/* Empty State Container */
+.empty-state {
+  text-align: center;
+  padding: 50px;
+  background-color: #1e293b;
+  border: 2px dashed #475569;
+  border-radius: 16px;
+  color: #94a3b8;
+}
+.btn-toggle:hover {
+  background-color: #e2e8f0;
+  color: #0f172a;
+}
+
+/* Empty State Message */
+.empty-state {
+  text-align: center;
+  padding: 40px;
+  background-color: white;
+  border: 2px dashed #cbd5e1;
+  border-radius: 12px;
+  color: #64748b;
+}
+
+/* --- MOBILE RESPONSIVE STYLES --- */
+@media (max-width: 768px) {
+  /* Reduce outer spacing so it hugs phone edges cleanly */
+  .app-container {
+    margin: 20px auto;
+    padding: 0 15px;
+  }
+
+  .app-title {
+    font-size: 1.8rem;
+  }
+
+  .job-list-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .job-card {
+    padding: 20px;
+  }
+
+  /* Allow the location and salary to stack vertically if they don't fit */
+  .job-details-pane {
+    flex-direction: column;
+    gap: 10px;
+    align-items: center;
+  }
+}
